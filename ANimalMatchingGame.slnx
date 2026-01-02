@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ANimalMatchingGame/AnimalMatchingGame.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
